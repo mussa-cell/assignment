@@ -1,0 +1,49 @@
+.product {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+
+.name {
+  width: 100px;
+  font-weight: bold;
+}
+
+.price {
+  color: green;
+  margin-left: -20px;
+}
+
+.qty {
+  width: 60px;
+  padding: 5px;
+}
+
+.item {
+  transform: scale(1.2);
+}
+
+button {
+  padding: 10px 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+.header {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 49px;
+}
+.head{
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}

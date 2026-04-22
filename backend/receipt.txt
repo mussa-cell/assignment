@@ -1,0 +1,9 @@
+name			price		qty
+====			====		===
+Sugar			700		1
+zigege			700		1
+Tondido			700		1
+zitumbuwa			700		1
+Bread			700		10
+
+Total: MK 9800
